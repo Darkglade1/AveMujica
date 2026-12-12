@@ -12,7 +12,7 @@ public class AleaIactaEst() : AveMujicaCard(0,
     CardType.Power, CardRarity.Rare,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<StrengthPower>(7)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<StrengthPower>(8)];
     
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -24,7 +24,7 @@ public class AleaIactaEst() : AveMujicaCard(0,
 
     protected override void OnUpgrade()
     {
-        DynamicVars["StrengthPower"].UpgradeValueBy(3);
+        DynamicVars["StrengthPower"].UpgradeValueBy(4);
     }
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [

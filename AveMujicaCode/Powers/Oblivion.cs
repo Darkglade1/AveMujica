@@ -37,7 +37,7 @@ public class Oblivion : AveMujicaPower
                 {
                     Flash();
                     var amountOfHpToLose = Hook.ModifyHpLost(Owner.Player.RunState, Owner.CombatState, weakestEnemy,
-                        Amount, ValueProp.Unpowered, Owner, null, HpLossHookPhase.AfterOsty, out var _);
+                        Amount, ValueProp.Unpowered, Owner, null, DamagePreviewTiming.None,HpLossHookPhase.AfterOsty, out var _);
                     if (weakestEnemy.CurrentHp + weakestEnemy.Block > amountOfHpToLose)
                     {
                         await CreatureCmd.Damage(new BlockingPlayerChoiceContext(), weakestEnemy, Amount, ValueProp.Unpowered, Owner);

@@ -13,9 +13,9 @@ public class VirtuosoBallad() : AveMujicaCard(1,
 {
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new ("Masterful",5)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new ("Masterful",7)];
     
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [];
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromEnchantment<Masterful>();
 
@@ -37,6 +37,6 @@ public class VirtuosoBallad() : AveMujicaCard(1,
 
     protected override void OnUpgrade()
     {
-        DynamicVars["Masterful"].UpgradeValueBy(2);
+        DynamicVars["Masterful"].UpgradeValueBy(3);
     }
 }
